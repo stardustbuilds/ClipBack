@@ -1,0 +1,16 @@
+<resources>
+    <color name="icon_bg">#0F1719</color>
+    <color name="bg">#F2F5F4</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface2">#E4EAE8</color>
+    <color name="ink">#111A1A</color>
+    <color name="ink2">#52605E</color>
+    <color name="line">#D3DBD8</color>
+    <color name="accent">#0A7259</color>
+    <color name="on_accent">#FFFFFF</color>
+    <color name="accent_soft">#D2EEE4</color>
+    <color name="clip">#9A5B00</color>
+    <color name="clip_soft">#FBE6C4</color>
+    <color name="danger">#B3261E</color>
+    <color name="danger_soft">#F9DEDC</color>
+</resources>

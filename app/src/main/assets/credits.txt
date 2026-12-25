@@ -1,0 +1,7 @@
+Speech engine: sherpa-onnx by the k2-fsa project (Apache License 2.0).
+Model runtime: ONNX Runtime by Microsoft (MIT License).
+Speech model: Kroko ASR English, community model, by Banafo (CC BY-SA). Used unmodified.
+Voice lock model: TitaNet Small by NVIDIA NeMo (CC BY 4.0), converted by the k2-fsa project.
+Kotlin standard library by JetBrains (Apache License 2.0).
+
+All of them run on this phone.

@@ -1,0 +1,12 @@
+out/
+build/
+.gradle/
+.idea/
+local.properties
+*.apk
+*.jks
+*.keystore
+signing/
+password.txt
+app/src/main/assets/model/
+app/src/main/jniLibs/
